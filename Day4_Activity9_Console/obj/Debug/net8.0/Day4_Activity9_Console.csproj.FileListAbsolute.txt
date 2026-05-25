@@ -1,0 +1,15 @@
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.GeneratedMSBuildEditorConfig.editorconfig
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.AssemblyInfoInputs.cache
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.AssemblyInfo.cs
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.csproj.CoreCompileInputs.cache
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.sourcelink.json
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\bin\Debug\net8.0\Day4_Activity9_Console.exe
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\bin\Debug\net8.0\Day4_Activity9_Console.deps.json
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\bin\Debug\net8.0\Day4_Activity9_Console.runtimeconfig.json
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\bin\Debug\net8.0\Day4_Activity9_Console.dll
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\bin\Debug\net8.0\Day4_Activity9_Console.pdb
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.dll
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\refint\Day4_Activity9_Console.dll
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.pdb
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\Day4_Activity9_Console.genruntimeconfig.cache
+Z:\BackEnd\CSharp\Day4_Activity\Day4_Activity9_Console\obj\Debug\net8.0\ref\Day4_Activity9_Console.dll
